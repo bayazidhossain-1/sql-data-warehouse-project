@@ -23,7 +23,7 @@ The warehouse supports further analysis of customer behaviour, product performan
 
 ## Data Architecture
 
-![Data Warehouse Architecture]()
+![Data Warehouse Architecture](docs/data_architecture.png)
 
 The architecture separates source ingestion, data preparation, and analytical consumption.
 
